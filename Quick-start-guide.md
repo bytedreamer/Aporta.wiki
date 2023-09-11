@@ -7,7 +7,7 @@ Once you have installed and started Aporta, what are the next steps to get a rea
 4. Add RS-485 port. **Currently, the Aporta service needs to be restarted if the RS-485 configuration changes**
 5. Add devices to the RS-485 port
 
-## Creating A door ##
+## Creating a door ##
 In order to create a door, a output endpoint needs to be created. This can be done with an add-on board to a Raspberry Pi and enabling the appropriate driver. The other option is to use an OSDP device that has I/O. 
 1. Under the Configuration menu, select Hardware->Doors.
 2. Doors can be added if there is at least one access reader and output available.
