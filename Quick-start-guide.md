@@ -1,19 +1,19 @@
 Once you have installed and started Aporta, what are the next steps to get a reader online and badge enrolled.
 
-## OSDP Configuration ##
+## OSDP configuration ##
 1. Under the Configuration menu, select Hardware->Drivers.
 2. Enable OSDP driver
 3. Click on OSDP driver link to open the configuration screen
 4. Add RS-485 port. **Currently, the Aporta service needs to be restarted if the RS-485 configuration changes**
 5. Add devices to the RS-485 port
 
-## Door ##
+## Creating A door ##
 In order to create a door, a output endpoint needs to be created. This can be done with an add-on board to a Raspberry Pi and enabling the appropriate driver. The other option is to use an OSDP device that has I/O. 
 1. Under the Configuration menu, select Hardware->Doors.
 2. Doors can be added if there is at least one access reader and output available.
 
-## Enroll Card ##
-Once a door has been added, it can be used to enroll credentials.
+## Enroll card ##
+Once a door has been added, it can be used to enroll cards.
 1. Swipe a badge on a reader that has been assigned to a door
 2. Under the Configuration menu, select Access->People.
 3. Add a person
