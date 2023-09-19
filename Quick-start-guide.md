@@ -8,7 +8,7 @@ Once you have installed and started Aporta, what are the next steps to get a rea
 5. Add devices to the RS-485 port
 
 ## Creating a door ##
-In order to create a door, a output endpoint needs to be created. This can be done with an add-on board to a Raspberry Pi and enabling the appropriate driver. The other option is to use an OSDP device that has I/O capabilities, such as the [Cypress OSM-2400](https://cypressintegration.com/products/osdp/osm-2400/) or [Azure Access BLU-IO21](https://azure-access.com/blu-io21/). 
+In order to create a door, an output endpoint needs to be created. This can be done with an add-on board to a Raspberry Pi and enabling the appropriate driver. The other option is to use an OSDP device that has I/O capabilities, such as the [Cypress OSM-2400](https://cypressintegration.com/products/osdp/osm-2400/) or [Azure Access BLU-IO21](https://azure-access.com/blu-io21/). 
 1. Under the Configuration menu, select Hardware->Doors.
 2. Doors can be added if there is at least one access reader and output available.
 
