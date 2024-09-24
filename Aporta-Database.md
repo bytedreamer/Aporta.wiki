@@ -8,22 +8,22 @@ Aporta.Core\DataAccess\aporta.sqlite
 
 Use [sqlitebrowser](https://sqlitebrowser.org/) to view the database tables.
 
-![sqlitebrowser view aporta](images/sqlitebrowser_view_aporta.jpg)
+![sqlitebrowser view aporta](https://github.com/bytedreamer/Aporta/blob/develop/docs/images/sqlitebrowser_view_aporta.jpg)
 
 
 # Database table creation
 
 The database table create scripts are stored in the Aporta.Core/DataAccess/Migrations folder
 
-![Database Table Creation Script Files](images/DatabaseTableCreationScriptFiles.jpg)
+![Database Table Creation Script Files](https://github.com/bytedreamer/Aporta/tree/develop/docs/images/DatabaseTableCreationScriptFiles.jpg)
 
-![Database Table Creation](images/DatabaseTableCreation.jpg)
+![Database Table Creation](https://github.com/bytedreamer/Aporta/blob/develop/docs/images/DatabaseTableCreation.jpg)
 
 # About the tables
 
 In the database, **Drivers** are stored in the Extensions table.
 
-![SQLLite ExtensionTable](images/SQLLite_ExtensionTable.jpg)
+![SQLLite ExtensionTable](https://github.com/bytedreamer/Aporta/blob/develop/docs/images/SQLLite_ExtensionTable.jpg)
 
 Column Extensions.Configuration stores the configuration for each driver as JSON.
 
