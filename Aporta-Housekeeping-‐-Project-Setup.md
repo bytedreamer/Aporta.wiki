@@ -1,7 +1,7 @@
 # Aporta Housekeeping - Project Setup
 
 ## Startup Project
-Set Aporta as the startup project. 
+Set **Aporta **as the startup project. 
 
 ![](https://github.com/bytedreamer/Aporta/blob/develop/docs/images/AportaStartupProject.JPG)
 
